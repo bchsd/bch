@@ -1,45 +1,34 @@
-Bridges Community House Website
+# Bridges Community House Website
 
 A static website built with Docusaurus 3 and hosted on GitHub Pages.
 
-Main configuration file:
+Website URL: https://bridgescommunityhouse.org/
 
-text
-docusaurus.config.js
+## Main configuration file:
 
-Update the following settings to match your GitHub repository:
+     docusaurus.config.js
 
-javascript
-url: 'https://YOUR_GITHUB_USERNAME.github.io',
-baseUrl: '/YOUR_REPOSITORY_NAME/',
-organizationName: 'YOUR_GITHUB_USERNAME',
-projectName: 'YOUR_REPOSITORY_NAME',
+## Instruction
 
 1. Install Dependencies
 
 After cloning the repository or downloading the source code, navigate to the project directory:
 
-bash
-cd bch
-
+     cd bch
 
 Install dependencies:
 
-bash
-npm install
+     npm install
 
 2. Run Locally
 
 Start the Docusaurus development server:
 
-bash
-npm run start
-
+     npm run start
 
 Open your browser:
 
-text
-http://localhost:3000
+     http://localhost:3000
 
 
 The development server automatically reloads when source files are modified.
@@ -48,60 +37,34 @@ The development server automatically reloads when source files are modified.
 
 Generate the production static website:
 
-bash
-npm run build
-
+     npm run build
 
 The generated static files will be available in:
 
-text
-build/
+     build/
 
 Preview Production Build
 
-Run:
-
-bash
-npm run serve
-
+     npm run serve
 
 Open:
 
-text
-http://localhost:3000
+     http://localhost:3000
 
 Clear Cache (Optional)
 
 If you encounter build or development issues:
 
-bash
-npm run clear
-
+     npm run clear
 
 Then rebuild:
 
-bash
-npm run build
+     npm run build
 
 4. Push Changes to GitHub
 
 After modifying the website, commit and push your changes.
 
-Check Git Status
-bash
-git status
-
-Add Changes
-bash
-git add .
-
-Commit Changes
-bash
-git commit -m "Update website"
-
-Push to GitHub
-bash
-git push origin main
 
 5. GitHub Pages Deployment
 
@@ -120,43 +83,38 @@ GitHub Pages Settings
 
 Ensure the repository is configured as follows:
 
-text
 Repository Settings
     └── Pages
          └── Build and deployment
               └── Source: GitHub Actions
 
-Website URL
-text
-https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPOSITORY_NAME/
-
 6. Daily Development Workflow
 
-Typical workflow when updating the website:
 
-bash
-# 1. Pull the latest changes
+## Typical workflow when updating the website:
+
+### 1. Pull the latest changes
 git pull origin main
 
-# 2. Start local development
+### 2. Start local development
 npm run start
 
-# 3. Build and verify the website
+### 3. Build and verify the website
 npm run build
 
-# 4. Check modified files
+### 4. Check modified files
 git status
 
-# 5. Stage changes
+### 5. Stage changes
 git add .
 
-# 6. Commit changes
+### 6. Commit changes
 git commit -m "Update website content"
 
-# 7. Push to GitHub
+### 7. Push to GitHub
 git push origin main
 
-
+## Notes:
 GitHub Actions will automatically build and deploy the updated website.
 
 Technology: Docusaurus 3 · React · CSS · GitHub Pages
