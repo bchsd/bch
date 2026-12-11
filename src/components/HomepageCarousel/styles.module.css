@@ -5,8 +5,10 @@
   aspect-ratio: 2048 / 1365;
   overflow: hidden;
   background: #222;
+  isolation: isolate;
 }
 
+/* Images */
 .slide {
   position: absolute;
   inset: 0;
@@ -14,10 +16,13 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+
   opacity: 0;
   visibility: hidden;
   z-index: 0;
-  transition: opacity 0.8s ease;
+
+  transition: opacity 1s ease-in-out,
+              visibility 1s ease-in-out;
 }
 
 .active {
@@ -26,22 +31,33 @@
   z-index: 1;
 }
 
+/* Navigation arrows */
 .arrow {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
   border: none;
   border-radius: 50%;
-  background: rgba(0, 0, 0, 0.45);
+  background: rgba(0, 0, 0, 0.55);
   color: white;
+
   font-size: 24px;
   width: 45px;
   height: 45px;
   cursor: pointer;
+
+  opacity: 1;
+  visibility: visible;
 }
 
 .arrow:hover {
-  background: rgba(0, 0, 0, 0.75);
+  background: rgba(0, 0, 0, 0.8);
 }
 
 .previous {
@@ -52,14 +68,21 @@
   right: 20px;
 }
 
+/* Slide indicators */
 .indicators {
   position: absolute;
+  z-index: 5;
   bottom: 20px;
   left: 0;
   right: 0;
+
   display: flex;
+  align-items: center;
   justify-content: center;
   gap: 10px;
+
+  opacity: 1;
+  visibility: visible;
 }
 
 .dot,
