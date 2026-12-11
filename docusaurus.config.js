@@ -103,7 +103,12 @@ const config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Bridges Community House. All Rights Reserved.`,
+      copyright: `
+        Copyright © ${new Date().getFullYear()} Bridges Community House.
+        All Rights Reserved.
+        <br />
+        Website designed and developed by Parker Nguyen.
+      `,
     },
   },
 };
