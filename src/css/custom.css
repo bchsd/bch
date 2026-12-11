@@ -1,0 +1,197 @@
+/* ========================================
+   GOOGLE FONTS
+======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+
+/* ========================================
+   BRAND COLORS - LIGHT MODE
+======================================== */
+
+:root {
+  --ifm-color-primary: #216b50;
+  --ifm-color-primary-dark: #1e6048;
+  --ifm-color-primary-darker: #1c5a43;
+  --ifm-color-primary-darkest: #174a37;
+  --ifm-color-primary-light: #267658;
+  --ifm-color-primary-lighter: #287c5d;
+  --ifm-color-primary-lightest: #2e8c69;
+
+  /* Typography */
+  --ifm-font-family-base: 'Nunito Sans', sans-serif;
+  --ifm-heading-font-family: 'Poppins', sans-serif;
+  --ifm-font-weight-base: 400;
+  --ifm-heading-font-weight: 600;
+}
+
+
+/* ========================================
+   BRAND COLORS - DARK MODE
+======================================== */
+
+[data-theme='dark'] {
+  --ifm-color-primary: #65c49a;
+  --ifm-color-primary-dark: #4db889;
+  --ifm-color-primary-darker: #3eae7d;
+  --ifm-color-primary-darkest: #32966a;
+  --ifm-color-primary-light: #7dccab;
+  --ifm-color-primary-lighter: #8bd3b5;
+  --ifm-color-primary-lightest: #a9e0c8;
+}
+
+
+/* ========================================
+   GLOBAL TYPOGRAPHY
+======================================== */
+
+body {
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+
+
+/* ========================================
+   NAVBAR
+======================================== */
+
+.navbar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.navbar__title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.navbar__link {
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 600;
+}
+
+
+/* ========================================
+   HOMEPAGE
+======================================== */
+
+.home-content {
+  padding: 60px 20px;
+}
+
+.welcome-section {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.welcome-section h1 {
+  font-size: 2.5rem;
+}
+
+.welcome-section p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+}
+
+
+/* ========================================
+   HOMEPAGE LINKS
+======================================== */
+
+.home-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.button {
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 700;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 768px) {
+  .home-content {
+    padding: 40px 15px;
+  }
+
+  .welcome-section h1 {
+    font-size: 2rem;
+  }
+
+  .welcome-section p {
+    font-size: 1.05rem;
+  }
+}
+
+
+/* Footer legal links: horizontal layout */
+.footer__links {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.footer__col {
+  width: auto;
+  flex: 0 0 auto;
+}
+
+.footer__title {
+  margin-bottom: 0;
+  font-weight: 700;
+}
+
+.footer__items {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.footer__item {
+  margin: 0;
+}
+
+.footer__link-item {
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 768px) {
+  .footer__links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .footer__items {
+    gap: 1rem;
+  }
+}
+

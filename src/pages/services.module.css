@@ -1,0 +1,322 @@
+
+/* =========================================
+   SERVICES PAGE
+========================================= */
+
+.servicesPage {
+  padding-bottom: 3rem;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.pageHeader {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 3rem;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--ifm-color-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  margin-bottom: 0.75rem;
+}
+
+.pageHeader h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.pageHeader p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* =========================================
+   SERVICE OVERVIEW CARDS
+========================================= */
+
+.overview {
+  background: var(--ifm-color-emphasis-100);
+  padding: 3rem 1.5rem;
+}
+
+.serviceGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.serviceCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2rem 1.25rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 12px;
+  background: var(--ifm-background-color);
+  text-decoration: none !important;
+  color: var(--ifm-font-color-base);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.serviceCard:hover {
+  transform: translateY(-5px);
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  color: var(--ifm-font-color-base);
+}
+
+.cardIcon {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-color-primary);
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
+}
+
+.serviceCard h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.serviceCard p {
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-600);
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* =========================================
+   DETAILED PROGRAM SHOWCASE
+========================================= */
+
+.programs {
+  max-width: 1300px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+.programRow {
+  display: flex;
+  align-items: center;
+  gap: 3.5rem;
+  padding: 3rem 0;
+  scroll-margin-top: 90px;
+}
+
+.programRow + .programRow {
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+
+/* Alternate image and text positions */
+
+.programRow.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Images */
+
+.programImage {
+  flex: 1 1 52%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 14px;
+  aspect-ratio: 3 / 2;
+  background: var(--ifm-color-emphasis-200);
+}
+
+.programImage img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.programImage:hover img {
+  transform: scale(1.04);
+}
+
+/* Text */
+
+.programContent {
+  flex: 1 1 48%;
+  min-width: 0;
+  padding: 1rem;
+}
+
+.programNumber {
+  display: inline-block;
+  color: var(--ifm-color-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin-bottom: 1rem;
+}
+
+.programContent h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+
+.programContent p {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 0;
+}
+
+/* =========================================
+   CALL TO ACTION
+========================================= */
+
+.callToAction {
+  max-width: 1000px;
+  margin: 4rem auto 1rem;
+  padding: 4rem 2rem;
+  text-align: center;
+  background: var(--ifm-color-emphasis-100);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 16px;
+}
+
+.callToAction h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.callToAction p {
+  max-width: 650px;
+  margin: 0 auto 0;
+  line-height: 1.8;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media screen and (max-width: 996px) {
+  .serviceGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .programRow {
+    gap: 2rem;
+  }
+
+  .programContent {
+    padding: 0;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media screen and (max-width: 768px) {
+  .pageHeader {
+    padding: 3rem 1.25rem 2rem;
+  }
+
+  .overview {
+    padding: 2rem 1rem;
+  }
+
+  .serviceGrid {
+    gap: 0.75rem;
+  }
+
+  .serviceCard {
+    padding: 1.5rem 0.75rem;
+  }
+
+  .cardIcon {
+    width: 54px;
+    height: 54px;
+    font-size: 1.7rem;
+  }
+
+  .serviceCard h2 {
+    font-size: 1rem;
+  }
+
+  .serviceCard p {
+    font-size: 0.85rem;
+  }
+
+  .programs {
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+
+  .programRow,
+  .programRow.reverse {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5rem;
+    padding: 2rem 0;
+  }
+
+  .programImage {
+    flex: none;
+    width: 100%;
+  }
+
+  .programContent {
+    padding: 0 0.25rem;
+  }
+
+  .programContent h2 {
+    margin-bottom: 0.75rem;
+  }
+
+  .programContent p {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+
+  .callToAction {
+    margin: 2rem 1rem 1rem;
+    padding: 3rem 1.5rem;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .serviceCard,
+  .programImage img {
+    transition: none;
+  }
+
+  .serviceCard:hover {
+    transform: none;
+  }
+}

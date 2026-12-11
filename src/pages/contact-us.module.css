@@ -1,0 +1,240 @@
+
+/* =========================================
+   CONTACT PAGE
+========================================= */
+
+.contactPage {
+  padding-bottom: 4rem;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.pageHeader {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 3rem;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--ifm-color-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  margin-bottom: 0.75rem;
+}
+
+.pageHeader h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.pageHeader p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CONTACT CONTAINER
+========================================= */
+
+.contactContainer {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem;
+  border-radius: 16px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  background: var(--ifm-color-emphasis-100);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* =========================================
+   CONTACT HEADER
+========================================= */
+
+.contactHeader {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.contactHeader h2 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.contactHeader p {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 1rem;
+  margin-bottom: 0;
+}
+
+/* =========================================
+   CONTACT GRID
+========================================= */
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  background: var(--ifm-background-color);
+  min-width: 0;
+}
+
+.contactIcon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-color-primary);
+  font-size: 1.5rem;
+}
+
+.contactItem h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.contactItem p {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 0.25rem;
+  overflow-wrap: anywhere;
+}
+
+.contactItem a {
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+
+.contactItem a:hover {
+  text-decoration: underline;
+}
+
+.hoursNote {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: var(--ifm-color-emphasis-600);
+  font-size: 0.85rem;
+}
+
+/* =========================================
+   CONTACT ACTION
+========================================= */
+
+.contactAction {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.contactAction p {
+  margin-bottom: 0rem;
+}
+
+.buttonIcon {
+  margin-right: 0.5rem;
+}
+
+/* =========================================
+   CLOSING MESSAGE
+========================================= */
+
+.closingMessage {
+  max-width: 750px;
+  margin: 4rem auto 0;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+.closingMessage h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.closingMessage p {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media screen and (max-width: 768px) {
+  .pageHeader {
+    padding: 3rem 1rem 2rem;
+  }
+
+  .contactContainer {
+    margin: 0 1rem;
+    padding: 2rem 1.25rem;
+  }
+
+  .contactGrid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .contactHeader {
+    margin-bottom: 2rem;
+  }
+
+  .contactHeader h2 {
+    font-size: 1.4rem;
+  }
+
+  .contactAction {
+    margin-top: 2rem;
+  }
+
+  .closingMessage {
+    margin-top: 3rem;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media screen and (max-width: 400px) {
+  .contactItem {
+    padding: 1rem;
+    gap: 0.75rem;
+  }
+
+  .contactIcon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.25rem;
+  }
+
+  .contactItem a {
+    font-size: 0.85rem;
+  }
+}
