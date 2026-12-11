@@ -10,7 +10,7 @@ Website URL: https://bridgescommunityhouse.org/
 
 ## Instruction
 
-1. Install Dependencies
+### 1. Install Dependencies
 
 After cloning the repository or downloading the source code, navigate to the project directory:
 
@@ -20,7 +20,7 @@ Install dependencies:
 
      npm install
 
-2. Run Locally
+#### 2. Run Locally
 
 Start the Docusaurus development server:
 
@@ -33,7 +33,7 @@ Open your browser:
 
 The development server automatically reloads when source files are modified.
 
-3. Build Locally
+#### 3. Build Locally
 
 Generate the production static website:
 
@@ -61,12 +61,12 @@ Then rebuild:
 
      npm run build
 
-4. Push Changes to GitHub
+#### 4. Push Changes to GitHub
 
 After modifying the website, commit and push your changes.
 
 
-5. GitHub Pages Deployment
+#### 5. GitHub Pages Deployment
 
 The project uses GitHub Actions for automatic deployment.
 
@@ -83,12 +83,10 @@ GitHub Pages Settings
 
 Ensure the repository is configured as follows:
 
-Repository Settings
-    └── Pages
-         └── Build and deployment
-              └── Source: GitHub Actions
-
-6. Daily Development Workflow
+     Repository Settings
+     └── Pages
+          └── Build and deployment
+               └── Source: GitHub Actions
 
 
 ## Typical workflow when updating the website:
