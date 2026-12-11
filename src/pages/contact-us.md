@@ -55,12 +55,12 @@ import styles from './contact-us.module.css';
         <div>
           <h3>Address</h3>
           {<p>
-            9504 Carroll Canyon Rd,
+            4555 El Cajon Blvd #A,
             <br />
-            San Diego, CA 92126
+            San Diego, CA 92115
           </p>}
           <Link
-            to="https://www.google.com/maps/search/?api=1&query=9504+Carroll+Canyon+Rd+San+Diego+CA+92126"
+            to="https://www.google.com/maps/search/?api=1&query=4555+El+Cajon+Blvd+%23A+San+Diego+CA+92115"
             target="_blank"
             rel="noopener noreferrer"
           >
