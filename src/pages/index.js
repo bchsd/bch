@@ -2,6 +2,9 @@
 import React from 'react';
 import Layout from '@theme/Layout';
 import HomepageCarousel from '../components/HomepageCarousel';
+import Testimonials from '../components/Testimonials';
+import Introduction from '../components/Introduction';
+
 import Link from '@docusaurus/Link';
 
 export default function Home() {
@@ -40,6 +43,12 @@ export default function Home() {
                 Schedule
                 </Link>
             </div>
+
+            {/* Introduction */}
+            <Introduction/>
+            
+            {/* Stories of Impact */}
+            <Testimonials/>
           </div>
         </div>
       </main>

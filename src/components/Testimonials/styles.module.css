@@ -1,0 +1,200 @@
+
+/* Testimonials Section */
+
+.testimonials {
+  padding: 65px 20px;
+  background: var(--ifm-background-color);
+}
+
+/* Section Header */
+
+.testimonialsHeader {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 55px;
+}
+
+.testimonialsHeader h2 {
+  font-size: 2.3rem;
+  color: var(--ifm-color-primary);
+  margin-bottom: 12px;
+}
+
+.testimonialsHeader p {
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+
+/* Stories Layout */
+
+.storiesList {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+}
+
+.storyRow {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 25px;
+  border-radius: 16px;
+  background: var(--ifm-card-background-color);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Alternate image and text positions */
+
+.storyRow:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.storyRow:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(33, 107, 80, 0.1);
+}
+
+/* Story Image */
+
+.storyImage {
+  flex: 0 0 130px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.storyImage img {
+  width: 115px;
+  height: 115px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--ifm-color-primary);
+}
+
+/* Story Content */
+
+.storyContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.testimonialQuote {
+  font-family: Georgia, serif;
+  font-size: 3rem;
+  line-height: 0.8;
+  font-weight: bold;
+  color: var(--ifm-color-primary);
+  margin-bottom: 12px;
+}
+
+.storyContent p {
+  font-size: 1rem;
+  line-height: 1.9;
+  margin-bottom: 18px;
+  opacity: 0.9;
+}
+
+/* Author Information */
+
+.testimonialAuthor {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.testimonialAuthor strong {
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.testimonialAuthor small {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+/* Call to Action */
+
+.testimonialsCta {
+  text-align: center;
+  margin: 55px auto 0;
+  padding: 35px 20px;
+  border-radius: 14px;
+  background: rgba(33, 107, 80, 0.07);
+}
+
+.testimonialsCta h3 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.testimonialsCta p {
+  margin-bottom: 20px;
+}
+
+.testimonialsCta .button {
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+}
+
+.testimonialsCta .button:hover {
+  transform: translateY(-2px);
+}
+
+/* Dark Mode */
+
+[data-theme='dark'] .storyRow {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+[data-theme='dark'] .testimonialsCta {
+  background: rgba(101, 196, 154, 0.1);
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+  .testimonials {
+    padding: 45px 15px;
+  }
+
+  .testimonialsHeader h2 {
+    font-size: 2rem;
+  }
+
+  .storiesList {
+    gap: 25px;
+  }
+
+  .storyRow,
+  .storyRow:nth-child(even) {
+    flex-direction: column;
+    text-align: center;
+    gap: 18px;
+    padding: 25px 20px;
+  }
+
+  .storyImage {
+    flex: none;
+  }
+
+  .storyImage img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .testimonialQuote {
+    font-size: 2.5rem;
+  }
+
+  .testimonialAuthor {
+    align-items: center;
+  }
+
+  .testimonialsCta {
+    margin-top: 35px;
+  }
+}
